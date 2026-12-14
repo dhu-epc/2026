@@ -5,8 +5,8 @@
 
 const TEXT = {
   // ---- Top bar / menu
-  "brand.short": '<img src="assets/epc-logo.png" alt="DHU EPC 2027" width="1200" height="549">', // top bar logo
-  brand: 'DHU English Presentation <br class="m-br">Contest 2027', // <br class="m-br"> = line break in the mobile footer only
+  "brand.short": '<img src="assets/epc-logo.png" alt="DHU EPC 2026" width="1200" height="549">', // top bar logo
+  brand: 'DHU English Presentation <br class="m-br">Contest 2026', // <br class="m-br"> = line break in the mobile footer only
   "nav.about": "ABOUT",
   "nav.teams": "TEAMS",
   "nav.people": "ORGANIZERS",
@@ -14,14 +14,14 @@ const TEXT = {
   "menu.no2": "02",
   "menu.no3": "03",
   "menu.foot":
-    "DHU ENGLISH PRESENTATION CONTEST 2027<br>2027 / 01 / 28 (THU) — SURUGADAI HALL",
+    "DHU ENGLISH PRESENTATION CONTEST 2026<br>2027 / 01 / 28 (THU) — SURUGADAI HALL",
   // ---- Hero
   "hero.sheet": "SHEET 01 — THE GIFT",
   "hero.title0": "DHU",
   "hero.title1": "ENGLISH",
   "hero.title2": "PRESENTATION",
   "hero.title3": "CONTEST",
-  "hero.year": "2027",
+  "hero.year": "2026",
   "hero.tagline": "20TH ANNIVERSARY — CHINA<br>A GIFT FROM NOW TO THE FUTURE",
   "hero.cta": 'GRAB A CUP <i class="arrow">→</i>',
   "hero.scroll": "SCROLL ↓",
@@ -29,7 +29,7 @@ const TEXT = {
   "hero.cup.dimension": "Ø 20 YEARS",
   "hero.table.head": "PROJECT No. 20",
   "hero.table.projectLabel": "PROJECT:",
-  "hero.table.project": "DHU ENGLISH PRESENTATION CONTEST 2027",
+  "hero.table.project": "DHU ENGLISH PRESENTATION CONTEST 2026",
   "hero.table.themeLabel": "THEME:",
   "hero.table.theme": "INSPIRE THE WORLD",
   "hero.table.dateLabel": "DATE:",
@@ -67,16 +67,16 @@ const TEXT = {
   "people.studentsAff": "Student Judges",
   // ---- Footer
   "footer.credit": 'Concept &amp; Web Design: Youmi Nagase<span class="cr-sep"> / </span><span class="cr">Logo Design: Amatuka Rin</span>',
-  "footer.copyright": "<small>© DHU EPC 2027</small>",
+  "footer.copyright": "<small>© DHU EPC 2026</small>",
   // ---- About page (about.html)
   "about.sheet": "SHEET 04 — SPECIFICATION",
   "about.title": "ABOUT",
   "about.contest.head": "THE CONTEST",
   "about.contest.body":
-    "The DHU English Presentation Contest is where Digital Hollywood University students take the stage and present their own projects — entirely in English. Teams pitch the ideas, prototypes and stories they have been building to an audience and a panel of judges.<br><br>2027 marks the 20th contest, under the theme “Inspire the World.”",
+    "The DHU English Presentation Contest is where Digital Hollywood University students take the stage and present their own projects — entirely in English. Teams pitch the ideas, prototypes and stories they have been building to an audience and a panel of judges.<br><br>2026 marks the 20th contest, under the theme “Inspire the World.”",
   "about.info.head": "EVENT INFORMATION",
   "about.info.eventLabel": "EVENT:",
-  "about.info.event": "DHU ENGLISH PRESENTATION CONTEST 2027",
+  "about.info.event": "DHU ENGLISH PRESENTATION CONTEST 2026",
   "about.info.themeLabel": "THEME:",
   "about.info.theme": "INSPIRE THE WORLD",
   "about.info.editionLabel": "EDITION:",

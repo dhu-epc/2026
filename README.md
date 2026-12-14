@@ -1,14 +1,14 @@
-# DHU English Presentation Contest 2027
+# DHU English Presentation Contest 2026
 
 [English](#english) | [日本語](#日本語)
 
-**Live site / 公開サイト:** https://dhu-epc.github.io/2027/
+**Live site / 公開サイト:** https://dhu-epc.github.io/2026/
 
 ---
 
 ## English
 
-Website for the DHU English Presentation Contest 2027 (short: DHU EPC) — the 20th contest (2027-01-28, Surugadai Hall).
+Website for the DHU English Presentation Contest 2026 (short: DHU EPC) — the 20th contest (2027-01-28, Surugadai Hall).
 Static HTML/CSS/JS — open `index.html` in a browser, no build step.
 
 ### Files
@@ -41,7 +41,7 @@ Design source: Figma file "whole" → page "design — teacup".
 
 ## 日本語
 
-DHU English Presentation Contest 2027（略称：DHU EPC）の公式サイトです。第20回大会（2027年1月28日、駿河台ホール）。
+DHU English Presentation Contest 2026（略称：DHU EPC）の公式サイトです。第20回大会（2027年1月28日、駿河台ホール）。
 HTML / CSS / JavaScript だけで作った静的サイトです。ビルドは不要で、`index.html` をブラウザで開けば表示できます。
 
 ### ファイル構成
