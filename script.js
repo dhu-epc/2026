@@ -267,7 +267,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (location.hash.startsWith('#team-')) history.replaceState(null, '', location.pathname);
   });
 
-  // Deep link: index.html#team-nun-tan opens that team's modal
+  // Deep link: index.html#team-rono opens that team's modal
   const m = location.hash.match(/^#team-(.+)$/);
   if (m) open(m[1], document.querySelector(`.card[data-team="${m[1]}"]`));
 });
