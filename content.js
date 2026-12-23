@@ -46,7 +46,7 @@ const TEXT = {
   "teams.groupSAB": "SA–B",
   "teams.countSAB": "6 TEAMS",
   "teams.groupCE": "C–E",
-  "teams.countCE": "2 TEAMS",
+  "teams.countCE": "3 TEAMS",
   // ---- People
   "people.sheet": "SHEET 03 — CREDITS",
   "people.lead": "Meet the contest team — the organizer, MC and judges.",
@@ -180,6 +180,12 @@ const TEAMS = {
     project: 'PROJECT M',
     team: 'STUDIST',
     members: ['Ruru Tanaka', 'Ryo Mitamura', 'Sayaka Hama', 'Mei Takenouchi', 'Ema Mizukami', 'Yutaro Hoshino'],
+  },
+  'initial-d': {
+    label: 'C–E  /  TEAM 09',
+    project: 'Dear My Destiny',
+    team: 'initial D',
+    members: ['Mio', 'Marina Kaji', 'Hemeka Sekiguchi', 'Naho Yokomizo', 'Honami Satou', 'Nana Kurokawa', 'Uta Mori', 'Ran Akiyama', 'Yusuke Ogura', 'Kengo Matsumoto', 'Ryouhei Otake', 'Touji Tarui', 'Raichi Hori', 'Kou Tuchida', 'Rio Nuibe'],
   },
 };
 
